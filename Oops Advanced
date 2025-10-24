@@ -149,7 +149,31 @@ public class Inoverloadoverriding {
 
 }
 --------------------------------------------------
+    subclass interface
 
+package present;
+
+
+public interface Sabari{
+void sound();
+}
+
+class Bike {
+	public void sound() { 
+		System.out.println("Bike riding");
+	}
+}
+
+public class Overriding implements Sabari{
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+	Bike b =new Bike();
+		b.sound();
+		
+	}
+}
+-----------------------------------------------------------
 
 
 
