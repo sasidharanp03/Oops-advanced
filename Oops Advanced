@@ -59,6 +59,8 @@ public class Overriding extends Courseclass {
 		Overriding m= new Overriding();
 		m.learn();
 		Courseclass c=new Courseclass();
+        c.learn();
+
 
 	}
 
